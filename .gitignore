@@ -1,0 +1,37 @@
+# QGIS
+.qgis2/
+*.qgs~
+*.qgz~
+*.qml~
+*.qrm
+*.qsv
+*.bak
+__pycache__/
+*.py[cod]
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary Data
+data/temp/
+exports/temp/
+
+# Python
+.env
+venv/
+.venv/
+*.log
+
+# QGIS Project specific
+# Sometimes you might want to ignore the project backup files
+*.qgz.backup
+
+# VS Code
+.vscode/
+*.code-workspace
